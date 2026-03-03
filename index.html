@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mayan Wooden Furniture</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f5ebdd;
+    color:#333;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 60px;
+    background:#5c3a21;
+    color:white;
+}
+
+.navbar h1{
+    font-size:28px;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+.navbar ul li{
+    cursor:pointer;
+}
+
+.navbar ul li:hover{
+    color:#c8a165;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    background:url("https://images.unsplash.com/photo-1582582494700-5f9b8e6a3f3e") no-repeat center/cover;
+    display:flex;
+    align-items:center;
+    padding-left:80px;
+    color:white;
+}
+
+.hero-text{
+    background:rgba(0,0,0,0.5);
+    padding:40px;
+    border-radius:10px;
+}
+
+.hero-text h2{
+    font-size:48px;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    margin-bottom:20px;
+}
+
+.btn{
+    background:#c8a165;
+    color:white;
+    padding:12px 25px;
+    border:none;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+.btn:hover{
+    background:#a87c3f;
+}
+
+/* Section Title */
+.section-title{
+    text-align:center;
+    margin:60px 0 30px 0;
+    font-size:32px;
+}
+
+/* Categories */
+.categories{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    padding:0 60px;
+}
+
+.category-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+    transition:0.3s;
+}
+
+.category-card:hover{
+    transform:translateY(-10px);
+}
+
+.category-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.category-card h3{
+    padding:15px;
+}
+
+/* Products */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+    padding:0 60px 60px 60px;
+}
+
+.product-card{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    text-align:center;
+    padding-bottom:20px;
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:scale(1.05);
+}
+
+.product-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.product-card h4{
+    margin:15px 0 5px 0;
+}
+
+.price{
+    color:#5c3a21;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+/* Footer */
+.footer{
+    background:#5c3a21;
+    color:white;
+    padding:40px 60px;
+    text-align:center;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h1>WoodCraft</h1>
+    <ul>
+        <li>Home</li>
+        <li>Shop</li>
+        <li>Living Room</li>
+        <li>Bedroom</li>
+        <li>Contact</li>
+    </ul>
+</div>
+
+<!-- Hero Section -->
+<div class="hero">
+    <div class="hero-text">
+        <h2>Crafted from Nature,<br>Designed for You</h2>
+        <p>Premium Solid Wood Furniture</p>
+        <button class="btn">Shop Now</button>
+    </div>
+</div>
+
+<!-- Categories -->
+<h2 class="section-title">Featured Categories</h2>
+<div class="categories">
+    <div class="category-card">
+        <img src="https://images.unsplash.com/photo-1616627456609-0f1f3a2b9e29">
+        <h3>Living Room</h3>
+    </div>
+
+    <div class="category-card">
+        <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf">
+        <h3>Bedroom</h3>
+    </div>
+
+    <div class="category-card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+        <h3>Dining</h3>
+    </div>
+
+    <div class="category-card">
+        <img src="https://images.unsplash.com/photo-1588854337116-1c3b2c5d7f16">
+        <h3>Office</h3>
+    </div>
+</div>
+
+<!-- Products -->
+<h2 class="section-title">Best Sellers</h2>
+<div class="products">
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1582582494700-5f9b8e6a3f3e">
+        <h4>Wooden Royal Sofa</h4>
+        <div class="price">₹24,999</div>
+        <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf">
+        <h4>Classic Wooden Bed</h4>
+        <div class="price">₹29,999</div>
+        <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+        <h4>Elegant Dining Set</h4>
+        <div class="price">₹34,999</div>
+        <button class="btn">Add to Cart</button>
+    </div>
+
+    <div class="footer">
+         <h3>Contact Us</h3>
+         <p>Phone:<a href="tele:+91 9074245321">+91 9074245321</a></p>
+         <p>Email:<a href="mayaninternationalwoodworks@gmail.com">mayaninternationalwoodworks@gmail.com</a></p>
+         <br>
+    <p>© 2026 Mayan Wooden Furniture | All Rights Reserved</p>
+</div>
+
+</body>
+</html>
